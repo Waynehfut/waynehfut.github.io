@@ -18,6 +18,7 @@ main:
     code: https://github.com/TeamofMIS/Chronic-Disease-Management
     bibtex: https://link.cnki.net/urlid/34.1336.N.20260310.1017.002
     image: /assets/img/lsc.png
+    notes: Featured
     add: In Chinese
 
   - title: CVS Assessment via Distillation-based Self-Supervised and Multiple Instance Learning in Laparoscopic Cholecystectomy
