@@ -1,3 +1,11 @@
+---
+layout: default
+title: Services
+permalink: /services/
+---
+
+<div class="page-section">
+<h2>Services</h2>
 
 
 <h4 class="section-subtitle">Conference Services</h4>
@@ -28,3 +36,6 @@
   <li><a href="https://www.tandfonline.com/journals/tjcd20">Journal of Control and Decision</a></li>
   <li><a href="https://www.nature.com/srep/">Scientific Reports</a></li>
 </ul>
+
+</div>
+

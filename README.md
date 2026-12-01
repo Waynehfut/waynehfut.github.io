@@ -1,2 +1,3 @@
-Dr Hao Wang homepage use The Minimal Light Theme
+# Hao Wang Homepage
 
+With the Minimal Light theme on Jekyll.
