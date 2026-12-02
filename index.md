@@ -3,7 +3,7 @@ layout: default
 permalink: /
 ---
 
-I am a lecturer(assistant professor) from School of Management and Intelligent Sciences, Hefei University of Technology. Previously, I received my Ph.D. in Management Science and Engineering from the Hefei University of Technology under the supervision of Prof. Shanlin Yang in 2021. I worked as a visiting scholar (2019-2020) at the University of Pittsburgh under the supervision of Prof. Youtao Zhang and received my B.S. in Software Engineering from the Hefei University of Technology in 2016.
+I am a associate professor from School of Management and Intelligent Sciences, Hefei University of Technology. Previously, I received my Ph.D. in Management Science and Engineering from the Hefei University of Technology under the supervision of Prof. Shanlin Yang in 2021. I worked as a visiting scholar (2019-2020) at the University of Pittsburgh under the supervision of Prof. Youtao Zhang and received my B.S. in Software Engineering from the Hefei University of Technology in 2016.
 
 My research interests include **Medical Image Analysis** (Surgical Vision, Vision-Language Model, Multi-Agent Cooperation) and **Healthcare Management** (Decision Support System, Clinical Diagnosis Support).
 
@@ -18,6 +18,7 @@ My research interests include **Medical Image Analysis** (Surgical Vision, Visio
 
 <div class="news-scroll" markdown="1">
 
+- **[2026/12]** 🎉 I’m now a tenured associate professor. Thanks for all!
 - **[2026/11]** Our paper on multi-agent cooperative decision-making has been featured on the journal’s official social media channels, congratulations to Wen.
 - **[2026/09]** One paper accepted by Chinese Journal of Management Science, congratulations to Shuizhou.
 - **[2026/08]** 🎉 Received the funding from the National Natural Science Foundation of China for Large-Small Model Collaborative Decision-Making in Minimally Invasive Surgery, Thanks for all.
